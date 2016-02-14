@@ -1,0 +1,3 @@
+Welcome to the autofwk wiki!
+This is a automated testing framework that developed with Java, support Web, IOS App, Android App, C/S client and API automated testing. For Web automation, inject Selenium 2.0 and testNG testing framework, support IE, Chrome and firefox, just change the key for browser. For IOS and Android App, inject Appium tool and java-client Java jar file. For API, inject HttpClient Java jar file, just support Http protocol request. For C/S client, inject Sikuli Java jar file, the jar driver the image in current screen.
+Any question, please fell free to connect me, 12288505@qq.com, Thanks.
